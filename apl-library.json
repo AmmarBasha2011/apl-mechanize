@@ -3,7 +3,7 @@
  "package": "mechanize",
  "version": "1.0.0",
  "title": "مكتبة mechanize للغة APL",
- "description": "مكتبة mechanize للغة APL. كلمات عربية للغة APL تلف حزمة mechanize.",
+ "description": "تصفّح الويب برمجيًا مع حفظ الحالة بأسماء عربية: استجابات الصفحات وتحويل النصوص.",
  "entry": "mechanize_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
