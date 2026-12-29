@@ -1,3 +1,5 @@
+Last updated: 2026-12-06
+
 # مكتبة mechanize للغة APL
 
 مكتبة mechanize للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `mechanize`.
